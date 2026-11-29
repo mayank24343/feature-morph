@@ -1,6 +1,10 @@
 build/
-output/
-__pycache__/
-*.pyc
+build-*/
+out/
+.vs/
 .vscode/
 .idea/
+*.user
+*.suo
+*.log
+.DS_Store
