@@ -1,4 +1,0 @@
-numpy
-imageio>=2.31
-imageio-ffmpeg
-opencv-python
