@@ -2,8 +2,6 @@
 
 A C++17 / OpenGL 3.3 application for **feature-based image morphing** using the Beier–Neely line-correspondence method. It provides an interactive editor for two input images, paired feature lines, a live intermediate morph, MediaPipe-assisted facial feature initialization, JSON correspondence interchange, and PNG / MP4 / GIF export.
 
-This README describes the Milestone 8H project archive and is intended to support both normal development and handoff to the teammate taking over the experiments stage.
-
 ---
 
 ## 1. Objective and method
