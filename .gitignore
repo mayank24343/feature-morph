@@ -8,3 +8,4 @@ out/
 *.suo
 *.log
 .DS_Store
+experiments/data/faces/*.png

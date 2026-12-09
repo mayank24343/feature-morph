@@ -1,0 +1,758 @@
+[
+ {
+  "file": "df_accessories_id1_00.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 543,
+  "iod_px_400": 118.02189641976538
+ },
+ {
+  "file": "df_accessories_id1_01.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 526,
+  "iod_px_400": 121.32388339600048
+ },
+ {
+  "file": "df_accessories_id1_02.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 542,
+  "iod_px_400": 117.26663045385915
+ },
+ {
+  "file": "df_accessories_id1_03.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 547,
+  "iod_px_400": 116.17095881209674
+ },
+ {
+  "file": "df_accessories_id1_04.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 488,
+  "iod_px_400": 123.02306848679726
+ },
+ {
+  "file": "df_accessories_id1_05.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 520,
+  "iod_px_400": 115.70764855416304
+ },
+ {
+  "file": "df_accessories_id1_06.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 485,
+  "iod_px_400": 125.53593601358152
+ },
+ {
+  "file": "df_accessories_id1_07.png",
+  "source_grid": "df_accessories_id1.jpg",
+  "src_px": 514,
+  "iod_px_400": 117.5136951501368
+ },
+ {
+  "file": "df_accessories_id2_00.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 496,
+  "iod_px_400": 115.43992613554082
+ },
+ {
+  "file": "df_accessories_id2_01.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 492,
+  "iod_px_400": 116.2869599369274
+ },
+ {
+  "file": "df_accessories_id2_02.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 491,
+  "iod_px_400": 117.28444834295419
+ },
+ {
+  "file": "df_accessories_id2_03.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 490,
+  "iod_px_400": 116.42175347967441
+ },
+ {
+  "file": "df_accessories_id2_04.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 476,
+  "iod_px_400": 120.44065880201389
+ },
+ {
+  "file": "df_accessories_id2_05.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 470,
+  "iod_px_400": 122.04507676211043
+ },
+ {
+  "file": "df_accessories_id2_06.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 466,
+  "iod_px_400": 121.14192458700538
+ },
+ {
+  "file": "df_accessories_id2_07.png",
+  "source_grid": "df_accessories_id2.jpg",
+  "src_px": 473,
+  "iod_px_400": 121.15491668760066
+ },
+ {
+  "file": "df_hair1_00.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 308,
+  "iod_px_400": 122.99413757439326
+ },
+ {
+  "file": "df_hair1_01.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 312,
+  "iod_px_400": 123.0962002914924
+ },
+ {
+  "file": "df_hair1_02.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 313,
+  "iod_px_400": 121.67424781397416
+ },
+ {
+  "file": "df_hair1_03.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 312,
+  "iod_px_400": 122.38085551768668
+ },
+ {
+  "file": "df_hair1_04.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 304,
+  "iod_px_400": 128.45238553632078
+ },
+ {
+  "file": "df_hair1_05.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 318,
+  "iod_px_400": 120.04913885342329
+ },
+ {
+  "file": "df_hair1_06.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 312,
+  "iod_px_400": 123.46573954821831
+ },
+ {
+  "file": "df_hair1_07.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 303,
+  "iod_px_400": 125.89065361850297
+ },
+ {
+  "file": "df_hair1_08.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 313,
+  "iod_px_400": 122.49524183408371
+ },
+ {
+  "file": "df_hair1_09.png",
+  "source_grid": "df_hair1.jpg",
+  "src_px": 313,
+  "iod_px_400": 122.47839650808908
+ },
+ {
+  "file": "df_hair2_00.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 324,
+  "iod_px_400": 118.1973990260831
+ },
+ {
+  "file": "df_hair2_01.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 316,
+  "iod_px_400": 122.80541259583973
+ },
+ {
+  "file": "df_hair2_02.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 313,
+  "iod_px_400": 123.27745745429347
+ },
+ {
+  "file": "df_hair2_03.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 313,
+  "iod_px_400": 123.45271480947162
+ },
+ {
+  "file": "df_hair2_04.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 314,
+  "iod_px_400": 123.14506084347917
+ },
+ {
+  "file": "df_hair2_05.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 315,
+  "iod_px_400": 120.67116024895816
+ },
+ {
+  "file": "df_hair2_06.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 313,
+  "iod_px_400": 120.8432525454919
+ },
+ {
+  "file": "df_hair2_07.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 312,
+  "iod_px_400": 123.25344530214002
+ },
+ {
+  "file": "df_hair2_08.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 309,
+  "iod_px_400": 125.0651413289087
+ },
+ {
+  "file": "df_hair2_09.png",
+  "source_grid": "df_hair2.jpg",
+  "src_px": 311,
+  "iod_px_400": 123.19379484361286
+ },
+ {
+  "file": "df_sx-data_09.png",
+  "source_grid": "df_sx-data.jpg",
+  "src_px": 61,
+  "iod_px_400": 103.87928411732364
+ },
+ {
+  "file": "df_variety_id1_00.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 685,
+  "iod_px_400": 114.29908403352526
+ },
+ {
+  "file": "df_variety_id1_01.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 455,
+  "iod_px_400": 124.61757746418749
+ },
+ {
+  "file": "df_variety_id1_02.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 470,
+  "iod_px_400": 117.19670133268808
+ },
+ {
+  "file": "df_variety_id1_05.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 448,
+  "iod_px_400": 118.02067608048385
+ },
+ {
+  "file": "df_variety_id1_06.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 453,
+  "iod_px_400": 117.44203903183067
+ },
+ {
+  "file": "df_variety_id1_07.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 450,
+  "iod_px_400": 115.59560528020153
+ },
+ {
+  "file": "df_variety_id1_08.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 437,
+  "iod_px_400": 122.00665719141354
+ },
+ {
+  "file": "df_variety_id1_09.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 471,
+  "iod_px_400": 109.68776286339885
+ },
+ {
+  "file": "df_variety_id1_10.png",
+  "source_grid": "df_variety_id1.jpg",
+  "src_px": 468,
+  "iod_px_400": 111.96131623940764
+ },
+ {
+  "file": "df_variety_id2_00.png",
+  "source_grid": "df_variety_id2.jpg",
+  "src_px": 644,
+  "iod_px_400": 116.34857568186067
+ },
+ {
+  "file": "df_variety_id2_04.png",
+  "source_grid": "df_variety_id2.jpg",
+  "src_px": 440,
+  "iod_px_400": 117.6614890290398
+ },
+ {
+  "file": "df_variety_id2_06.png",
+  "source_grid": "df_variety_id2.jpg",
+  "src_px": 447,
+  "iod_px_400": 114.28024196162536
+ },
+ {
+  "file": "df_variety_id2_09.png",
+  "source_grid": "df_variety_id2.jpg",
+  "src_px": 436,
+  "iod_px_400": 114.52352517012432
+ },
+ {
+  "file": "df_variety_id2_10.png",
+  "source_grid": "df_variety_id2.jpg",
+  "src_px": 420,
+  "iod_px_400": 111.2575349052144
+ },
+ {
+  "file": "fs_dataset_samples_00.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 254,
+  "iod_px_400": 111.65720477378478
+ },
+ {
+  "file": "fs_dataset_samples_01.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 260,
+  "iod_px_400": 107.31961076144339
+ },
+ {
+  "file": "fs_dataset_samples_02.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 241,
+  "iod_px_400": 116.81615402086028
+ },
+ {
+  "file": "fs_dataset_samples_03.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 240,
+  "iod_px_400": 115.43139530869628
+ },
+ {
+  "file": "fs_dataset_samples_04.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 241,
+  "iod_px_400": 107.4590731754955
+ },
+ {
+  "file": "fs_dataset_samples_05.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 250,
+  "iod_px_400": 106.87854015553413
+ },
+ {
+  "file": "fs_dataset_samples_06.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 229,
+  "iod_px_400": 119.07931948376061
+ },
+ {
+  "file": "fs_dataset_samples_07.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 237,
+  "iod_px_400": 116.37322714799559
+ },
+ {
+  "file": "fs_dataset_samples_08.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 247,
+  "iod_px_400": 110.74486572912326
+ },
+ {
+  "file": "fs_dataset_samples_09.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 244,
+  "iod_px_400": 104.11058483176835
+ },
+ {
+  "file": "fs_dataset_samples_11.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 228,
+  "iod_px_400": 112.04821239116411
+ },
+ {
+  "file": "fs_dataset_samples_12.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 223,
+  "iod_px_400": 125.95599993856112
+ },
+ {
+  "file": "fs_dataset_samples_13.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 229,
+  "iod_px_400": 116.76626333757966
+ },
+ {
+  "file": "fs_dataset_samples_15.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 210,
+  "iod_px_400": 112.53209122378298
+ },
+ {
+  "file": "fs_dataset_samples_16.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 223,
+  "iod_px_400": 115.12508310288253
+ },
+ {
+  "file": "fs_dataset_samples_17.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 226,
+  "iod_px_400": 109.80538553984846
+ },
+ {
+  "file": "fs_dataset_samples_18.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 223,
+  "iod_px_400": 110.98144565165997
+ },
+ {
+  "file": "fs_dataset_samples_19.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 233,
+  "iod_px_400": 110.65298295888891
+ },
+ {
+  "file": "fs_dataset_samples_20.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 241,
+  "iod_px_400": 106.44298605721995
+ },
+ {
+  "file": "fs_dataset_samples_21.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 199,
+  "iod_px_400": 119.28570699520796
+ },
+ {
+  "file": "fs_dataset_samples_22.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 217,
+  "iod_px_400": 110.78101848805747
+ },
+ {
+  "file": "fs_dataset_samples_23.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 218,
+  "iod_px_400": 109.22811914273825
+ },
+ {
+  "file": "fs_dataset_samples_24.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 222,
+  "iod_px_400": 116.2879982819388
+ },
+ {
+  "file": "fs_dataset_samples_25.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 215,
+  "iod_px_400": 122.3751333622977
+ },
+ {
+  "file": "fs_dataset_samples_26.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 220,
+  "iod_px_400": 115.43286869477336
+ },
+ {
+  "file": "fs_dataset_samples_27.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 218,
+  "iod_px_400": 114.92641349951985
+ },
+ {
+  "file": "fs_dataset_samples_28.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 236,
+  "iod_px_400": 102.12478003983844
+ },
+ {
+  "file": "fs_dataset_samples_29.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 221,
+  "iod_px_400": 109.19283387804569
+ },
+ {
+  "file": "fs_dataset_samples_30.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 206,
+  "iod_px_400": 116.83722922996432
+ },
+ {
+  "file": "fs_dataset_samples_31.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 233,
+  "iod_px_400": 104.20923843907637
+ },
+ {
+  "file": "fs_dataset_samples_32.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 200,
+  "iod_px_400": 131.49733425230235
+ },
+ {
+  "file": "fs_dataset_samples_33.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 222,
+  "iod_px_400": 105.96014956668354
+ },
+ {
+  "file": "fs_dataset_samples_34.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 211,
+  "iod_px_400": 116.82696651503447
+ },
+ {
+  "file": "fs_dataset_samples_35.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 209,
+  "iod_px_400": 123.7629104671555
+ },
+ {
+  "file": "fs_dataset_samples_36.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 229,
+  "iod_px_400": 104.23170931388324
+ },
+ {
+  "file": "fs_dataset_samples_37.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 208,
+  "iod_px_400": 114.61158456366651
+ },
+ {
+  "file": "fs_dataset_samples_38.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 216,
+  "iod_px_400": 107.3168413490216
+ },
+ {
+  "file": "fs_dataset_samples_40.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 213,
+  "iod_px_400": 111.07678774477593
+ },
+ {
+  "file": "fs_dataset_samples_41.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 195,
+  "iod_px_400": 123.78110031962531
+ },
+ {
+  "file": "fs_dataset_samples_42.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 213,
+  "iod_px_400": 117.42911821092768
+ },
+ {
+  "file": "fs_dataset_samples_44.png",
+  "source_grid": "fs_dataset_samples.jpg",
+  "src_px": 214,
+  "iod_px_400": 113.4051225189799
+ },
+ {
+  "file": "fs_dataset_samples_2_02.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 103,
+  "iod_px_400": 110.51367872813388
+ },
+ {
+  "file": "fs_dataset_samples_2_04.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 96,
+  "iod_px_400": 122.14123975680818
+ },
+ {
+  "file": "fs_dataset_samples_2_08.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 102,
+  "iod_px_400": 111.64706704225563
+ },
+ {
+  "file": "fs_dataset_samples_2_09.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 94,
+  "iod_px_400": 127.35850105390428
+ },
+ {
+  "file": "fs_dataset_samples_2_13.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 90,
+  "iod_px_400": 125.68761647378824
+ },
+ {
+  "file": "fs_dataset_samples_2_14.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 99,
+  "iod_px_400": 112.40632266101882
+ },
+ {
+  "file": "fs_dataset_samples_2_20.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 93,
+  "iod_px_400": 114.93247428645263
+ },
+ {
+  "file": "fs_dataset_samples_2_21.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 98,
+  "iod_px_400": 101.87814023068736
+ },
+ {
+  "file": "fs_dataset_samples_2_22.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 85,
+  "iod_px_400": 122.32931094464415
+ },
+ {
+  "file": "fs_dataset_samples_2_23.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 94,
+  "iod_px_400": 111.51192786819772
+ },
+ {
+  "file": "fs_dataset_samples_2_24.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 85,
+  "iod_px_400": 129.89918507661554
+ },
+ {
+  "file": "fs_dataset_samples_2_29.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 82,
+  "iod_px_400": 107.94334345303983
+ },
+ {
+  "file": "fs_dataset_samples_2_31.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 87,
+  "iod_px_400": 119.61934713745016
+ },
+ {
+  "file": "fs_dataset_samples_2_33.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 81,
+  "iod_px_400": 119.30004677539667
+ },
+ {
+  "file": "fs_dataset_samples_2_39.png",
+  "source_grid": "fs_dataset_samples_2.jpg",
+  "src_px": 90,
+  "iod_px_400": 111.14028125052454
+ },
+ {
+  "file": "fs_iccv21_expression_samples_00.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 355,
+  "iod_px_400": 114.45485637471201
+ },
+ {
+  "file": "fs_iccv21_expression_samples_01.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 343,
+  "iod_px_400": 116.23014556352314
+ },
+ {
+  "file": "fs_iccv21_expression_samples_02.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 371,
+  "iod_px_400": 108.88847919982285
+ },
+ {
+  "file": "fs_iccv21_expression_samples_03.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 357,
+  "iod_px_400": 114.1667201455033
+ },
+ {
+  "file": "fs_iccv21_expression_samples_04.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 385,
+  "iod_px_400": 107.27514407989308
+ },
+ {
+  "file": "fs_iccv21_expression_samples_05.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 384,
+  "iod_px_400": 106.99935984873679
+ },
+ {
+  "file": "fs_iccv21_expression_samples_06.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 344,
+  "iod_px_400": 118.17077386642224
+ },
+ {
+  "file": "fs_iccv21_expression_samples_07.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 341,
+  "iod_px_400": 118.3900600979813
+ },
+ {
+  "file": "fs_iccv21_expression_samples_08.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 345,
+  "iod_px_400": 116.73592782060341
+ },
+ {
+  "file": "fs_iccv21_expression_samples_09.png",
+  "source_grid": "fs_iccv21_expression_samples.png",
+  "src_px": 329,
+  "iod_px_400": 117.48112643812671
+ },
+ {
+  "file": "fs_iccv21_identity_samples_00.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 360,
+  "iod_px_400": 126.78549870102512
+ },
+ {
+  "file": "fs_iccv21_identity_samples_01.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 371,
+  "iod_px_400": 113.58571089513647
+ },
+ {
+  "file": "fs_iccv21_identity_samples_02.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 351,
+  "iod_px_400": 126.11434209281636
+ },
+ {
+  "file": "fs_iccv21_identity_samples_03.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 331,
+  "iod_px_400": 131.7867451666952
+ },
+ {
+  "file": "fs_iccv21_identity_samples_04.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 358,
+  "iod_px_400": 112.72945695642527
+ },
+ {
+  "file": "fs_iccv21_identity_samples_05.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 325,
+  "iod_px_400": 119.45676185787288
+ },
+ {
+  "file": "fs_iccv21_identity_samples_06.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 336,
+  "iod_px_400": 119.29265559589697
+ },
+ {
+  "file": "fs_iccv21_identity_samples_07.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 336,
+  "iod_px_400": 123.14749896292086
+ },
+ {
+  "file": "fs_iccv21_identity_samples_08.png",
+  "source_grid": "fs_iccv21_identity_samples.png",
+  "src_px": 336,
+  "iod_px_400": 115.6475515827838
+ }
+]
